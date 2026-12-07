@@ -32,7 +32,7 @@ Atualmente desenvolvo projetos reais como sistemas de gerenciamento e jogos web,
 
 #### 🚀 Stack Principal
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=ts,react,next,nodejs" />
+  <img src="https://skillicons.dev/icons?i=ts,react,next,nest,nodejs" />
 </div>
 
 #### 🧩 Front-end
@@ -42,12 +42,12 @@ Atualmente desenvolvo projetos reais como sistemas de gerenciamento e jogos web,
 
 #### ⚙️ Back-end & Banco de Dados
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=nodejs,mysql" />
+  <img src="https://skillicons.dev/icons?i=nodejs,nest,mysql,prisma" />
 </div>
 
 #### 🛠️ Ferramentas
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=vscode,git,github,figma" />
+  <img src="https://skillicons.dev/icons?i=vscode,git,github,docker,figma" />
 </div>
 
 ---
